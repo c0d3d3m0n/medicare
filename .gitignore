@@ -1,0 +1,8 @@
+backend/.env
+venv/
+*.sqlite3
+__pycache__/
+.DS_Store
+node_modules/
+.idea/
+.vscode/
